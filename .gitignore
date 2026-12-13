@@ -1,0 +1,26 @@
+# Build output
+build/
+# The packaged DLL is a build product; releases ship it in the zip (./release.sh)
+GameData/JetCurveGrapher/Plugins/*.dll
+GameData/JetCurveGrapher/Plugins/*.pdb
+# Release zips
+release/
+*.zip
+
+# The KSP Agent Bridge copy is its own git repository (dev tool, never shipped).
+KSP-Agent-Bridge/
+
+# Local tool and editor state
+.claude/settings.local.json
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.tmp
+
+# Local only: agent notes and this machine's KSP path for build.sh
+CLAUDE.md
+.ksp_dir
